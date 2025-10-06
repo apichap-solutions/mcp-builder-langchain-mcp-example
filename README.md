@@ -1,10 +1,15 @@
 # 🎵 Welcome to your Langchain MCP Spotify Chatbot Project!  
 
-An AI-powered chatbot that integrates with Spotify API features.  
-The project is split into two parts:  
+This repository is a demo project showing how to build a chat agent with [MCP-Builder.ai](https://mcp-builder.ai/) and [LangChain](https://www.langchain.com/). 
+
+It integrates with Spotify API features to showcase conversational AI capabilities.
+The project is split into two parts:
+
 - **Backend**: A FastAPI + LangChain + MCP-powered agent.  
 - **Frontend**: A Lovable-generated chatbot UI
 
+📖 For more details and step-by-step guides, check out the related blog post:
+ - [Build an AI Agent connected with any API using LangChain MCP & Python](https://portal.dev.mcp-builder.ai/mcp-training-center/build-ai-agent-langchain-mcp)
 ---
 
 ## 📌 Project Info  
